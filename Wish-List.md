@@ -1,4 +1,14 @@
-Feel free to add/modify books or categories.
+Feel free to:
+<ol>
+  <li>click "Edit" button</li>
+  <li>follow the "Example" below     
+    <ol>
+      <li>add/modify books or categories</li>
+      <li>add amazon/douban/taobao link</li>
+    </ol>
+  </li>               
+  <li><b>the books belong to our orgnization. You should return them after borrowing</b></li>
+</ol>
 
 Philosophy
 + Empty...
