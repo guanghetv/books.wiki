@@ -22,6 +22,7 @@ Technology
 + [计算之书](http://product.dangdang.com/20123824.html) ['似乎目前只能买二手书']
 + [利用Python进行数据分析](http://www.amazon.cn/%E5%88%A9%E7%94%A8Python%E8%BF%9B%E8%A1%8C%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90-%E9%BA%A6%E9%87%91%E5%B0%BC/dp/B00GHGZLWS/ref=sr_1_3?s=books&ie=UTF8&qid=1446804326&sr=1-3&keywords=python)
 + [Python自动化运维](http://product.dangdang.com/23593858.html)
++ [node.js实战](http://product.dangdang.com/23447428.html)
 
 Product
 + Empty...
