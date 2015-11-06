@@ -34,6 +34,7 @@ Ability
 + Empty...
 
 Other
++ [国际象棋战术大全](http://product.dangdang.com/22879237.html)
 + [Trends in Quantitative Finance]()
 + [Building Reliable Trading Systems: Tradable Strategies That Perform As They Backtest and Meet Your Risk-Reward Goals]()
 + [Steam]()
