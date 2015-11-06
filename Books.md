@@ -1,4 +1,4 @@
-Welcome to the our bookshelf!
+Welcome!
 
 Philosophy
 + Empty...
