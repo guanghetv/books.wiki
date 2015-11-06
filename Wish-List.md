@@ -25,6 +25,7 @@ Technology
 + [node.js实战](http://product.dangdang.com/23447428.html)
 + [MongoDB大数据处理权威指南（第2版）](http://product.dangdang.com/23615943.html)
 + [OpenStack部署实践](http://product.dangdang.com/23439356.html)
++ [Packt订阅](http://packtpub.com)
 
 Product
 + Empty...
