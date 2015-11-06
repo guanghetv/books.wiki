@@ -1,3 +1,5 @@
+Feel free to add/modify books or categories.
+
 Philosophy
 + Empty...
 
