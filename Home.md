@@ -16,7 +16,6 @@ Technology
 + [Node.js权威指南](http://product.dangdang.com/23460706.html)
 + [移动App测试的22条军规](http://product.dangdang.com/23736712.html)
 + [图解HTTP](http://www.amazon.cn/gp/product/B00JTQK1L4)
-
 + [Eloquent Javascript](http://eloquentjavascript.net/)
 + [Nosql精粹](http://www.amazon.cn/NoSQL%E7%B2%BE%E7%B2%B9-%E5%A1%9E%E5%BE%97%E6%8B%89%E5%90%89/dp/B00EEQ2GPS/ref=sr_1_1?ie=UTF8&qid=1414351943&sr=8-1&keywords=Nosql%E7%B2%BE%E7%B2%B9)
 + [MongoDB权威指南](http://www.amazon.cn/MongoDB%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97-%E9%9C%8D%E5%A4%9A%E7%BD%97%E5%A4%AB/dp/B00HLX035Q/ref=sr_1_1?ie=UTF8&qid=1414352145&sr=8-1&keywords=mongo)
