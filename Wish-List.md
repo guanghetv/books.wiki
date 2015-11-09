@@ -12,7 +12,7 @@ Feel free to:
 </ol>
 
 Philosophy
-+ Empty...
++ ［哥德尔、艾舍尔、巴赫](http://book.douban.com/subject/1291204/)
 
 Methodology
 + Empty...
@@ -24,6 +24,8 @@ Product
 
 Ability
 + Empty...
++ [代码大全（第2版）](http://book.douban.com/subject/1477390/)
 
 Other
 + [如何变得有思想](http://book.douban.com/subject/26268552/)
++ [1984](http://book.douban.com/subject/5299764/)
