@@ -24,7 +24,8 @@ Technology
 + [AngularJS权威教程](http://www.amazon.cn/3/dp/B00MOOXJA8/ref=sr_1_1?ie=UTF8&qid=1414351997&sr=8-1&keywords=angularjs)
 + [REST实战](http://www.amazon.cn/REST%E5%AE%9E%E6%88%98-%E4%B8%AD%E6%96%87%E7%89%88%E8%B6%85%E5%AA%92%E4%BD%93%E5%92%8C%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84-%E9%9F%A6%E4%BC%AF/dp/B005XGSFE4/ref=sr_1_2?ie=UTF8&qid=1414354174&sr=8-2&keywords=Rest)
 + [RESTful Web APIs中文版](http://www.amazon.cn/RESTful-Web-APIs%E4%B8%AD%E6%96%87%E7%89%88-%E4%BC%A6%E7%BA%B3%E5%BE%B7%C2%B7%E7%90%86%E6%9F%A5%E5%BE%B7%E6%A3%AE/dp/B00KWGEI64/ref=sr_1_1?ie=UTF8&qid=1414354174&sr=8-1&keywords=Rest)
-+ [深入浅出NodeJS](http://www.amazon.cn/%E6%B7%B1%E5%85%A5%E6%B5%85%E5%87%BANode-js-%E6%9C%B4%E7%81%B5/dp/B00GOM5IL4/ref=sr_1_1?ie=UTF8&qid=1414351820&sr=8-1&keywords=nodejs)
++ [大型网站技术架构](http://www.amazon.cn/%E5%A4%A7%E5%9E%8B%E7%BD%91%E7%AB%99%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84-%E6%A0%B8%E5%BF%83%E5%8E%9F%E7%90%86%E4%B8%8E%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90-%E6%9D%8E%E6%99%BA%E6%85%A7/dp/B00F3Z26G8/ref=sr_1_1?ie=UTF8&qid=1414352079&sr=8-1&keywords=%E5%A4%A7%E5%9E%8B%E7%BD%91%E7%AB%99)
++ [Git Pro](http://git-scm.com/book/en/v2)
 
 Ability
 + Empty...
