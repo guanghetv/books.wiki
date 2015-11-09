@@ -24,18 +24,11 @@ Methodology
 + [程序员修炼之道:从小工到专家](http://www.amazon.cn/gp/product/B004GV08CY/ref=as_li_ss_tl?ie=UTF8&camp=536&tag=lucida-23&creativeASIN=B004GV08CY&linkCode=as2&creative=3132)
 
 Technology
-+ [Example](http://www.amazon.cn/MongoDB%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97-%E9%9C%8D%E5%A4%9A%E7%BD%97%E5%A4%AB/dp/B00HLX035Q/)
-
-+ [计算之书](http://product.dangdang.com/20123824.html) ['似乎目前只能买二手书']
 + [利用Python进行数据分析](http://www.amazon.cn/%E5%88%A9%E7%94%A8Python%E8%BF%9B%E8%A1%8C%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90-%E9%BA%A6%E9%87%91%E5%B0%BC/dp/B00GHGZLWS/ref=sr_1_3?s=books&ie=UTF8&qid=1446804326&sr=1-3&keywords=python)
-+ [Python自动化运维](http://product.dangdang.com/23593858.html)
-+ [node.js实战](http://product.dangdang.com/23447428.html)
 + [MongoDB大数据处理权威指南（第2版）](http://product.dangdang.com/23615943.html)
 + [OpenStack部署实践](http://product.dangdang.com/23439356.html)
 + [Packt订阅](http://packtpub.com)
-+ [移动App测试的22条军规](http://product.dangdang.com/23736712.html)
-+ [深入浅出Node.js](http://product.dangdang.com/23371791.html)
-+ [Node.js权威指南](http://product.dangdang.com/23460706.html)
+
 
 Product
 + Empty...
@@ -51,4 +44,3 @@ Other
 + [Trends in Quantitative Finance]()
 + [Building Reliable Trading Systems: Tradable Strategies That Perform As They Backtest and Meet Your Risk-Reward Goals]()
 + [Steam]()
-+ [《必然》KK新书,2016年2月1号亚马逊有](http://www.amazon.cn/s/ref=nb_sb_noss_1?__mk_zh_CN=%E4%BA%9A%E9%A9%AC%E9%80%8A%E7%BD%91%E7%AB%99&url=search-alias%3Daps&field-keywords=%E5%BF%85%E7%84%B6)
