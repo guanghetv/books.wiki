@@ -9,7 +9,7 @@ Methodology
 + Empty...
 
 Technology
-+ [计算之书](http://product.dangdang.com/20123824.html) ['似乎目前只能买二手书']
++ [计算之书](http://www.amazon.cn/gp/product/0387407375/)
 + [Python自动化运维](http://product.dangdang.com/23593858.html)
 + [node.js实战](http://product.dangdang.com/23447428.html)
 + [深入浅出Node.js](http://product.dangdang.com/23371791.html)
