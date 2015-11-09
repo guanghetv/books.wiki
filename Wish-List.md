@@ -34,6 +34,8 @@ Technology
 + [OpenStack部署实践](http://product.dangdang.com/23439356.html)
 + [Packt订阅](http://packtpub.com)
 + [移动App测试的22条军规](http://product.dangdang.com/23736712.html)
++ [深入浅出Node.js](http://product.dangdang.com/23371791.html)
++ [Node.js权威指南](http://product.dangdang.com/23460706.html)
 
 Product
 + Empty...
