@@ -1,9 +1,10 @@
 Feel free to:
 <ol>
+  <li>request by <b>yourself</b>
   <li>click "Edit" button</li>
   <li>follow the "Example" below     
     <ol>
-      <li>add/modify books or categories</li>
+      <li>add/modify books<b>(≤5)</b> or categories</li>
       <li>add amazon/douban/taobao link</li>
     </ol>
   </li>               
