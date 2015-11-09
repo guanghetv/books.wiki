@@ -12,7 +12,7 @@ Feel free to:
 </ol>
 
 Philosophy
-+ ［哥德尔、艾舍尔、巴赫](http://book.douban.com/subject/1291204/)
++ [哥德尔、艾舍尔、巴赫](http://book.douban.com/subject/1291204/)
 
 Methodology
 + Empty...
