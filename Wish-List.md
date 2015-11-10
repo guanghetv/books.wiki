@@ -19,6 +19,9 @@ Methodology
 
 Technology
 + Empty...
++ [ECMAScript 6入门(全彩)](http://product.dangdang.com/23546442.html)
++ [Git版本控制管理（第2版）](http://product.dangdang.com/23657840.html#catalog)
+
 Product
 + Empty...
 
