@@ -28,6 +28,7 @@ Product
 Ability
 + Empty...
 + [代码大全（第2版）](http://book.douban.com/subject/1477390/)
++ [复杂性思考/Think Complexity](http://book.douban.com/subject/24530461/)
 
 Other
 + [如何变得有思想](http://book.douban.com/subject/26268552/)
