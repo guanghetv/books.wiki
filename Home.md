@@ -27,7 +27,6 @@ Technology
 + [大型网站技术架构](http://www.amazon.cn/%E5%A4%A7%E5%9E%8B%E7%BD%91%E7%AB%99%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84-%E6%A0%B8%E5%BF%83%E5%8E%9F%E7%90%86%E4%B8%8E%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90-%E6%9D%8E%E6%99%BA%E6%85%A7/dp/B00F3Z26G8/ref=sr_1_1?ie=UTF8&qid=1414352079&sr=8-1&keywords=%E5%A4%A7%E5%9E%8B%E7%BD%91%E7%AB%99)
 + [Git Pro](http://git-scm.com/book/en/v2)
 + [Web信息架构：设计大型网站](http://www.amazon.cn/Web%E4%BF%A1%E6%81%AF%E6%9E%B6%E6%9E%84-%E8%AE%BE%E8%AE%A1%E5%A4%A7%E5%9E%8B%E7%BD%91%E7%AB%99-%E8%8E%AB%E7%BB%B4%E5%B0%94/dp/B00G6SNZXY/ref=sr_1_1?ie=UTF8&qid=1447294094&sr=8-1&keywords=Web%E4%BF%A1%E6%81%AF%E6%9E%B6%E6%9E%84%EF%BC%9A%E8%AE%BE%E8%AE%A1%E5%A4%A7%E5%9E%8B%E7%BD%91%E7%AB%99)
-
 + [敏捷软件开发 原则、模式与实践](http://www.amazon.cn/%E6%95%8F%E6%8D%B7%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91-%E9%A9%AC%E4%B8%81/dp/B00116MMA8/ref=sr_1_1?ie=UTF8&qid=1447294140&sr=8-1&keywords=%E6%95%8F%E6%8D%B7%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91+%E5%8E%9F%E5%88%99%E3%80%81%E6%A8%A1%E5%BC%8F%E4%B8%8E%E5%AE%9E%E8%B7%B5)
 + [易读代码的艺术（影印版）](http://www.amazon.cn/%E6%98%93%E8%AF%BB%E4%BB%A3%E7%A0%81%E7%9A%84%E8%89%BA%E6%9C%AF-%E5%8D%9A%E6%96%AF%E9%9F%A6%E5%B0%94/dp/B008IBND20/ref=sr_1_1?ie=UTF8&qid=1447294159&sr=8-1&keywords=%E6%98%93%E8%AF%BB%E4%BB%A3%E7%A0%81%E7%9A%84%E8%89%BA%E6%9C%AF%EF%BC%88%E5%BD%B1%E5%8D%B0%E7%89%88%EF%BC%89)
 + [Head First设计模式](http://www.amazon.cn/Head-First%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F-%E5%BC%97%E9%87%8C%E6%9B%BC/dp/B0011FBU34/ref=sr_1_1?ie=UTF8&qid=1447294184&sr=8-1&keywords=Head+First%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F)
