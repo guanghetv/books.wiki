@@ -24,6 +24,7 @@ Product
 
 Ability
 + [代码大全（第2版）](http://book.douban.com/subject/1477390/)
++ [算法的乐趣](https://book.douban.com/subject/26351257/)
 
 
 Other
