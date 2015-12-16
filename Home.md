@@ -37,6 +37,9 @@ Technology
 Philosophy
 + [哥德尔、艾舍尔、巴赫](http://book.douban.com/subject/1291204/)
 
+Design
++ [英文原版画册油画集The Jean-Michel Basquiat巴斯奎特精装图书籍](http://book.douban.com/subject/5042666/)
+
 Ability
 + Empty...
 
