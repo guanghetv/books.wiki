@@ -24,7 +24,7 @@ Technology
 + [Git版本控制管理（第2版）](http://product.dangdang.com/23657840.html#catalog)
 
 Product
-+ Empty...
++  [设计心理学](http://www.amazon.cn/gp/product/B00XVP096Q/ref=ox_sc_act_title_4?ie=UTF8&psc=1&smid=A1AJ19PSB66TGU)
 
 Ability
 + [代码大全（第2版）](http://book.douban.com/subject/1477390/)
