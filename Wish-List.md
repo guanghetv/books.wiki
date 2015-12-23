@@ -22,6 +22,7 @@ Methodology
 
 Technology
 + [Git版本控制管理（第2版）](http://product.dangdang.com/23657840.html#catalog)
++ [集体智慧编程](http://www.amazon.cn/%E9%9B%86%E4%BD%93%E6%99%BA%E6%85%A7%E7%BC%96%E7%A8%8B-%E6%89%98%E6%AF%94%C2%B7%E8%A5%BF%E6%A0%BC%E5%85%B0/dp/B00UI93JD8/ref=sr_1_1?ie=UTF8&qid=1450850849&sr=8-1&keywords=%E9%9B%86%E4%BD%93%E6%99%BA%E6%85%A7%E7%BC%96%E7%A8%8B)
 
 Product
 +  [设计心理学](http://www.amazon.cn/gp/product/B00XVP096Q/ref=ox_sc_act_title_4?ie=UTF8&psc=1&smid=A1AJ19PSB66TGU)
