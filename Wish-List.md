@@ -38,7 +38,7 @@ Product
 Ability
 + [代码大全（第2版）](http://book.douban.com/subject/1477390/)
 + [算法的乐趣](https://book.douban.com/subject/26351257/)
-
++ [数据可视化之美](http://product.dangdang.com/21096921.html)
 
 Other
 + [1984](http://book.douban.com/subject/5299764/)
