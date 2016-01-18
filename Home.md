@@ -24,7 +24,6 @@ Technology
 + [node.js实战](http://product.dangdang.com/23447428.html)
 + [深入浅出Node.js](http://product.dangdang.com/23371791.html)
 + [Node.js权威指南](http://product.dangdang.com/23460706.html)
-+ [计算之书](http://www.amazon.cn/gp/product/0387407375/)
 + [Nosql精粹](http://www.amazon.cn/NoSQL%E7%B2%BE%E7%B2%B9-%E5%A1%9E%E5%BE%97%E6%8B%89%E5%90%89/dp/B00EEQ2GPS/ref=sr_1_1?ie=UTF8&qid=1414351943&sr=8-1&keywords=Nosql%E7%B2%BE%E7%B2%B9)
 + [MongoDB权威指南](http://www.amazon.cn/MongoDB%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97-%E9%9C%8D%E5%A4%9A%E7%BD%97%E5%A4%AB/dp/B00HLX035Q/ref=sr_1_1?ie=UTF8&qid=1414352145&sr=8-1&keywords=mongo)
 + [移动App测试的22条军规](http://product.dangdang.com/23736712.html)
@@ -36,6 +35,7 @@ Technology
 + [数据挖掘与数据化运营实战](http://www.amazon.cn/%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%8C%96%E8%BF%90%E8%90%A5%E5%AE%9E%E6%88%98-%E6%80%9D%E8%B7%AF-%E6%96%B9%E6%B3%95-%E6%8A%80%E5%B7%A7%E4%B8%8E%E5%BA%94%E7%94%A8-%E5%8D%A2%E8%BE%89/dp/B00D678U6K/ref=sr_1_1?ie=UTF8&qid=1447294203&sr=8-1&keywords=%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%8C%96%E8%BF%90%E8%90%A5%E5%AE%9E%E6%88%98)
 + [大数据时代](http://www.amazon.cn/%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%97%B6%E4%BB%A3-%E7%94%9F%E6%B4%BB-%E5%B7%A5%E4%BD%9C%E4%B8%8E%E6%80%9D%E7%BB%B4%E7%9A%84%E5%A4%A7%E5%8F%98%E9%9D%A9-%E7%BB%B4%E5%85%8B%E6%89%98%E2%80%A2%E8%BF%88%E5%B0%94-%E8%88%8D%E6%81%A9%E4%BC%AF%E6%A0%BC/dp/B00AIG0PGK/ref=sr_1_1?ie=UTF8&qid=1447294117&sr=8-1&keywords=%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%97%B6%E4%BB%A3)
 + [代码大全（第2版）](http://book.douban.com/subject/1477390/)
++ [计算之书](http://www.amazon.cn/gp/product/0387407375/)
 + [算法的乐趣](https://book.douban.com/subject/26351257/)
 
 Product & design
