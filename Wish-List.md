@@ -21,7 +21,7 @@ Methodology
 + [人月神话](https://www.amazon.cn/%E4%BA%BA%E6%9C%88%E7%A5%9E%E8%AF%9D-%E5%B0%8F%E5%BC%97%E9%9B%B7%E5%BE%B7%E9%87%8C%E5%85%8B%C2%B7%E5%B8%83%E9%B2%81%E5%85%8B%E6%96%AF/dp/B00VR8ZO28/ref=sr_1_1?ie=UTF8&qid=1479216882&sr=8-1&keywords=%E4%BA%BA%E6%9C%88%E7%A5%9E%E8%AF%9D) 项目管理经典中的经典，而且我们正在堕入到这本书中所描述的项目管理陷阱中
 
 Technology
-+ Empty...
++ [深入react技术栈](https://book.douban.com/subject/26918038/)
 
 Product
 + Empty...
