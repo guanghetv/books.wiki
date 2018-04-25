@@ -6,6 +6,8 @@ Feel free to:
     <ol>
       <li>add/modify books<b>(≤5)</b> or categories</li>
       <li>add amazon/douban/taobao link</li>
+      <li>add 'u name" and' request date'</li>
+      <li>case:《代码大全》亚马逊购买地址 陈凯 2018-4-20  </li>
     </ol>
   </li>               
   <li><b>the books belong to our orgnization. You should return them after borrowing</b></li>
