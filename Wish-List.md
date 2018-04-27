@@ -30,7 +30,7 @@ Technology
 + [函数式攻城指南](https://book.douban.com/subject/26883736/)
 + [痛点-Small Data](https://item.jd.com/12128630.html) 于露 2018年04月25日 
 + [Kotlin实战](https://item.jd.com/12224904.html) 冼超华 2018年04月27日 
-+ [Java并发编程的艺术](https://item.jd.com/12224904.html) 王江涛 2018年04月27日 
++ [Java并发编程的艺术](http://item.jd.com/11740734.html) 王江涛 2018年04月27日 
 
 
 Product
