@@ -29,6 +29,8 @@ Technology
 + [响应式Web设计:HTML5和CSS3实战(第2版)](https://www.amazon.cn/%E5%93%8D%E5%BA%94%E5%BC%8FWeb%E8%AE%BE%E8%AE%A1-HTML5%E5%92%8CCSS3%E5%AE%9E%E6%88%98-%E7%AC%AC2%E7%89%88-%E8%8B%B1-%E6%9C%AC-%E5%BC%97%E8%8E%B1%E6%81%A9/dp/B01MYA9MC1/ref=sr_1_1?ie=UTF8&qid=1497586466&sr=8-1&keywords=%E5%93%8D%E5%BA%94%E5%BC%8Fweb%E8%AE%BE%E8%AE%A1)
 + [函数式攻城指南](https://book.douban.com/subject/26883736/)
 + [痛点-Small Data](https://item.jd.com/12128630.html) 于露 2018年04月25日 
++ [Kotlin实战](https://item.jd.com/12224904.html) 冼超华 2018年04月27日 
+
 
 Product
 + Empty...
