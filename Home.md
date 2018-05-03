@@ -41,6 +41,9 @@ Technology
 + [计算之书](http://www.amazon.cn/gp/product/0387407375/)
 + [算法的乐趣](https://book.douban.com/subject/26351257/)
 + [Swift 100个Swift2必备Tip](https://www.amazon.cn/Swifter-100%E4%B8%AASwift-2%E5%BC%80%E5%8F%91%E5%BF%85%E5%A4%87Tip-%E7%8E%8B%E5%B7%8D/dp/B019CRN7TW/ref=sr_1_1?ie=UTF8&qid=1462848006&sr=8-1&keywords=100%E4%B8%AAswift+2%E5%BC%80%E5%8F%91%E5%BF%85%E5%A4%87tip)
++ [痛点-Small Data](https://item.jd.com/12128630.html) 于露 2018年04月25日 
++ [Kotlin实战](https://item.jd.com/12224904.html) 冼超华 2018年04月27日 
++ [Java并发编程的艺术](http://item.jd.com/11740734.html) 王江涛 2018年04月27日 
 
 Product & design
 +  [设计心理学](http://www.amazon.cn/gp/product/B00XVP096Q/ref=ox_sc_act_title_4?ie=UTF8&psc=1&smid=A1AJ19PSB66TGU)
