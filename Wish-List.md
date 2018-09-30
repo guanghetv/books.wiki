@@ -15,15 +15,16 @@ Feel free to:
 </ol>
 
 Design
-
++ Empty...
 
 Philosophy
 + Empty...
 
 Methodology
-
++ Empty...
 
 Technology
++ Empty...
 
 Product
 + Empty...
