@@ -8,7 +8,6 @@ Feel free to:
       <li>add amazon/douban/taobao link</li>
       <li>add 'u name" and' request date'</li>
       <li>case:《代码大全》亚马逊购买地址 陈凯 2018-4-20  </li>
-      <li>《Node.js：来一打 C++ 扩展》<a href="https://item.jd.com/12380404.html">京东购买地址</a> 闫成冉 2018-9-30</li>
     </ol>
   </li>               
   <li><b>the books belong to our orgnization. You should return them after borrowing</b></li>
@@ -24,7 +23,7 @@ Methodology
 + Empty...
 
 Technology
-+ Empty...
+<li>《Node.js：来一打 C++ 扩展》<a href="https://item.jd.com/12380404.html">京东购买地址</a> 闫成冉 2018-9-30</li>
 
 Product
 + Empty...
