@@ -23,7 +23,7 @@ Methodology
 + Empty...
 
 Technology
-<li>《Node.js：来一打 C++ 扩展》<a href="https://item.jd.com/12380404.html">京东购买地址</a> 闫成冉 2018-9-30</li>
++ <li>《Node.js：来一打 C++ 扩展》<a href="https://item.jd.com/12380404.html">京东购买地址</a> 闫成冉 2018-9-30</li>
 
 Product
 + Empty...
