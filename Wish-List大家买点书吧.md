@@ -1,24 +1,7 @@
-> 1.c++ Primer Plus 第六版
+> 1.c/c++ Primer Plus 第六版[京东购买地址](https://item.jd.com/26794604339.html)  高雪荣 2018-11-12
 
-> 2.javascript设计模式（作者：曾探）
+> 2.Nodejs进阶之路 [京东购买地址](https://item.jd.com/30664636203.html) 高雪荣 2018-11-12
 
-> 3.javascript语言精粹
+> 3.Nodejs来一打c++扩展 [京东购买地址](https://item.jd.com/12380404.html) 高雪荣 2018-11-12
 
-> 4.python机器学习实践指南
-
-> 5.深入理解Linux内核
-
-> 6.循环渐进学Docker
-
-> 7.经济学通识课（作者:尼尔·基什特尼）
-
-> 8.Nodejs进阶之路（作者:尤嘉）
-
-> 9.Nodejs来一打c++扩展
-
-> 10.人人都是产品经理
-
-> 11.运营之光
-
-> 12.产品的视角
 
